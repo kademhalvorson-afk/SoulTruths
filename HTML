@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Soul Truths Intuitive — Beth Simon</title>
+<meta name="description" content="Heart-centered intuitive guidance, mediumship, oracle and tarot readings, and energy clearing with Beth Simon." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@200;300;400;500&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #eae8e4;
+    --cream-soft: #f3f1ed;
+    --ink: #1a1a1a;
+    --ink-soft: #4a4a4a;
+    --muted: #8a8783;
+    --line: #d6d2cb;
+    --accent: #7d6b5a;       /* warm dusty taupe */
+    --accent-soft: #b8a890;
+    --overlay: rgba(20, 18, 22, 0.55);
+    --headline: 'Raleway', 'Helvetica Neue', sans-serif;
+    --body: 'Roboto', -apple-system, system-ui, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: var(--body);
+    font-weight: 300;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+
+  /* ===== NAV ===== */
+  header.site-nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(234, 232, 228, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 1.25rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+  }
+  .brand {
+    font-family: var(--headline);
+    font-weight: 300;
+    font-size: 1.35rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+  .brand span { color: var(--accent); }
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    list-style: none;
+  }
+  .nav-links a {
+    font-family: var(--headline);
+    font-size: 0.85rem;
+    font-weight: 400;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-soft);
+    transition: color 0.3s;
+    padding: 0.5rem 0;
+    position: relative;
+  }
+  .nav-links a:hover { color: var(--accent); }
+  .nav-links a::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0;
+    width: 0; height: 1px;
+    background: var(--accent);
+    transition: width 0.4s ease;
+  }
+  .nav-links a:hover::after { width: 100%; }
+  .fb-link {
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border: 1px solid var(--line);
+    padding: 0 !important;
+    transition: all 0.3s ease;
+  }
+  .fb-link::after { display: none; }
+  .fb-link:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--cream) !important;
+  }
+  .pay-btn {
+    display: inline-block;
+    padding: 0.7rem 1.6rem;
+    background: var(--ink);
+    color: var(--cream);
+    font-family: var(--headline);
+    font-size: 0.78rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    border: 1px solid var(--ink);
+    transition: all 0.3s ease;
+  }
+  .pay-btn:hover { background: transparent; color: var(--ink); }
+  .menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.3rem;
+    color: var(--ink);
+  }
+
+  /* ===== HERO ===== */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    overflow: hidden;
+    padding: 8rem 2rem 4rem;
+    color: var(--cream);
+  }
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 30% 20%, rgba(180, 160, 130, 0.35) 0%, transparent 50%),
+      radial-gradient(ellipse at 70% 80%, rgba(80, 70, 90, 0.4) 0%, transparent 55%),
+      linear-gradient(135deg, #2a2530 0%, #1a1820 40%, #3a3035 100%);
+  }
+  .hero-bg::before {
+    /* starfield */
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 20% 30%, rgba(255,255,255,0.6), transparent),
+      radial-gradient(1px 1px at 60% 70%, rgba(255,255,255,0.5), transparent),
+      radial-gradient(1.5px 1.5px at 80% 20%, rgba(255,255,255,0.7), transparent),
+      radial-gradient(1px 1px at 40% 80%, rgba(255,255,255,0.5), transparent),
+      radial-gradient(1px 1px at 90% 50%, rgba(255,255,255,0.4), transparent),
+      radial-gradient(1.5px 1.5px at 15% 60%, rgba(255,255,255,0.6), transparent),
+      radial-gradient(1px 1px at 50% 15%, rgba(255,255,255,0.45), transparent),
+      radial-gradient(1px 1px at 75% 90%, rgba(255,255,255,0.5), transparent);
+    background-size: 100% 100%;
+    opacity: 0.7;
+  }
+  .moon {
+    position: absolute;
+    top: 18%; right: 12%;
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #f5efe2, #d4c8a8 70%);
+    box-shadow: 0 0 60px rgba(245, 239, 226, 0.4), 0 0 100px rgba(245, 239, 226, 0.2);
+    opacity: 0.85;
+    animation: float 8s ease-in-out infinite;
+  }
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-15px); }
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 760px;
+  }
+  .hero-eyebrow {
+    font-family: var(--headline);
+    font-size: 0.85rem;
+    font-weight: 300;
+    letter-spacing: 0.5em;
+    text-transform: uppercase;
+    color: var(--accent-soft);
+    margin-bottom: 2rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .hero-eyebrow::before, .hero-eyebrow::after {
+    content: '';
+    width: 30px;
+    height: 1px;
+    background: var(--accent-soft);
+  }
+  .hero h1 {
+    font-family: var(--headline);
+    font-weight: 200;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    line-height: 1.1;
+    letter-spacing: 0.02em;
+    margin-bottom: 1.5rem;
+  }
+  .hero h1 em {
+    font-style: italic;
+    font-weight: 300;
+    color: var(--accent-soft);
+  }
+  .hero p {
+    font-size: 1.1rem;
+    color: rgba(234, 232, 228, 0.85);
+    max-width: 540px;
+    margin: 0 auto 2.5rem;
+    font-weight: 300;
+  }
+  .btn {
+    display: inline-block;
+    padding: 1rem 2.5rem;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--headline);
+    font-size: 0.85rem;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    border: 1px solid var(--cream);
+    transition: all 0.4s ease;
+    cursor: pointer;
+  }
+  .btn:hover {
+    background: transparent;
+    color: var(--cream);
+  }
+  .btn-dark {
+    background: var(--ink);
+    color: var(--cream);
+    border: 1px solid var(--ink);
+  }
+  .btn-dark:hover {
+    background: transparent;
+    color: var(--ink);
+  }
+  .scroll-cue {
+    position: absolute;
+    bottom: 2.5rem; left: 50%;
+    transform: translateX(-50%);
+    width: 1px; height: 50px;
+    background: linear-gradient(to bottom, transparent, var(--accent-soft));
+    z-index: 2;
+  }
+  .scroll-cue::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: -3px;
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--accent-soft);
+    animation: bob 2s ease-in-out infinite;
+  }
+  @keyframes bob {
+    0%, 100% { transform: translateY(0); opacity: 1; }
+    50% { transform: translateY(10px); opacity: 0.4; }
+  }
+
+  /* ===== SECTIONS ===== */
+  section { padding: 7rem 2rem; position: relative; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .section-eyebrow {
+    font-family: var(--headline);
+    font-size: 0.8rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 1.5rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+  }
+  .section-eyebrow::before {
+    content: '✦';
+    color: var(--accent);
+    font-size: 0.7rem;
+  }
+  .section-title {
+    font-family: var(--headline);
+    font-weight: 300;
+    font-size: clamp(2rem, 4vw, 3.25rem);
+    line-height: 1.2;
+    letter-spacing: 0.01em;
+    margin-bottom: 2rem;
+    color: var(--ink);
+  }
+  .section-title em {
+    font-style: italic;
+    color: var(--accent);
+    font-weight: 300;
+  }
+
+  /* ===== AWAKENING (Verbiage block) ===== */
+  .awakening {
+    text-align: center;
+    background: var(--cream);
+    padding: 8rem 2rem;
+    position: relative;
+  }
+  .awakening::before {
+    content: '';
+    position: absolute;
+    top: 3rem; left: 50%;
+    transform: translateX(-50%);
+    width: 60px; height: 1px;
+    background: var(--accent);
+  }
+  .awakening-text {
+    max-width: 760px;
+    margin: 0 auto;
+  }
+  .awakening-text p {
+    font-family: var(--headline);
+    font-weight: 300;
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 1.5rem;
+    letter-spacing: 0.01em;
+  }
+  .awakening-text p:last-child {
+    font-style: italic;
+    color: var(--accent);
+    margin-top: 2.5rem;
+  }
+  .ornament {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin: 3rem auto 0;
+    color: var(--accent);
+  }
+  .ornament-line {
+    width: 60px;
+    height: 1px;
+    background: var(--accent);
+    opacity: 0.5;
+  }
+
+  /* ===== ABOUT ===== */
+  .about {
+    background: var(--cream-soft);
+  }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 5rem;
+    align-items: center;
+  }
+  .about-image-wrap {
+    position: relative;
+    aspect-ratio: 3/4;
+    overflow: hidden;
+  }
+  .about-image {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: saturate(0.95) brightness(1.02);
+    transition: transform 0.8s ease;
+  }
+  .about-image-wrap:hover .about-image { transform: scale(1.03); }
+  .about-image-wrap::before {
+    content: '';
+    position: absolute;
+    top: -15px; left: -15px; right: 15px; bottom: 15px;
+    border: 1px solid var(--accent);
+    z-index: -1;
+  }
+  .about-text p {
+    font-size: 1.05rem;
+    color: var(--ink-soft);
+    margin-bottom: 1.5rem;
+  }
+  .signature {
+    font-family: var(--headline);
+    font-style: italic;
+    font-size: 1.5rem;
+    color: var(--accent);
+    margin-top: 2rem;
+    font-weight: 300;
+  }
+
+  /* ===== OFFERINGS ===== */
+  .offerings {
+    background: var(--cream);
+  }
+  .offerings-header {
+    text-align: center;
+    margin-bottom: 4rem;
+  }
+  .offerings-header .section-eyebrow { justify-content: center; }
+  .offerings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+  }
+  .offering {
+    background: var(--cream-soft);
+    padding: 3rem 2.5rem;
+    border: 1px solid var(--line);
+    transition: all 0.4s ease;
+    position: relative;
+    text-align: center;
+  }
+  .offering:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 50px rgba(40, 35, 30, 0.08);
+    border-color: var(--accent);
+  }
+  .offering-icon {
+    width: 60px; height: 60px;
+    margin: 0 auto 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent);
+    font-size: 1.8rem;
+  }
+  .offering h3 {
+    font-family: var(--headline);
+    font-weight: 400;
+    font-size: 1.4rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    color: var(--ink);
+  }
+  .offering p {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+  }
+
+  /* ===== INVITATION ===== */
+  .invitation {
+    background: linear-gradient(135deg, #2a2530 0%, #3a3035 100%);
+    color: var(--cream);
+    text-align: center;
+    padding: 6rem 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .invitation::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(1px 1px at 15% 25%, rgba(255,255,255,0.4), transparent),
+      radial-gradient(1px 1px at 70% 60%, rgba(255,255,255,0.5), transparent),
+      radial-gradient(1.5px 1.5px at 40% 80%, rgba(255,255,255,0.6), transparent),
+      radial-gradient(1px 1px at 85% 15%, rgba(255,255,255,0.4), transparent);
+    opacity: 0.5;
+  }
+  .invitation-content { position: relative; z-index: 2; max-width: 600px; margin: 0 auto; }
+  .invitation h2 {
+    font-family: var(--headline);
+    font-weight: 200;
+    font-size: clamp(2rem, 4vw, 3rem);
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+  }
+  .invitation h2 em { color: var(--accent-soft); font-style: italic; }
+  .invitation p {
+    color: rgba(234, 232, 228, 0.8);
+    margin-bottom: 2.5rem;
+    font-size: 1.05rem;
+  }
+
+  /* ===== CONTACT ===== */
+  .contact {
+    background: var(--cream-soft);
+  }
+  .contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+  .contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-top: 2.5rem;
+  }
+  .contact-row {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--line);
+  }
+  .contact-label {
+    font-family: var(--headline);
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  .contact-value {
+    font-family: var(--headline);
+    font-weight: 300;
+    font-size: 1.25rem;
+    color: var(--ink);
+    transition: color 0.3s;
+  }
+  a.contact-value:hover { color: var(--accent); }
+
+  form { display: flex; flex-direction: column; gap: 1.5rem; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  input, textarea {
+    width: 100%;
+    padding: 1rem 0;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--body);
+    font-size: 1rem;
+    color: var(--ink);
+    outline: none;
+    transition: border-color 0.3s;
+  }
+  input:focus, textarea:focus { border-bottom-color: var(--accent); }
+  input::placeholder, textarea::placeholder {
+    color: var(--muted);
+    font-family: var(--headline);
+    letter-spacing: 0.08em;
+  }
+  textarea { resize: vertical; min-height: 100px; }
+
+  /* ===== FOOTER ===== */
+  footer.site-footer {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 4rem 2rem 2rem;
+    text-align: center;
+  }
+  .footer-brand {
+    font-family: var(--headline);
+    font-weight: 300;
+    font-size: 1.5rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+  }
+  .footer-tagline {
+    font-family: var(--headline);
+    font-style: italic;
+    color: var(--accent-soft);
+    margin-bottom: 2rem;
+    font-size: 0.95rem;
+  }
+  .footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 2.5rem;
+    margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+    list-style: none;
+  }
+  .footer-links a {
+    font-family: var(--headline);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(234, 232, 228, 0.7);
+    transition: color 0.3s;
+  }
+  .footer-links a:hover { color: var(--accent-soft); }
+  .footer-divider {
+    width: 60px; height: 1px;
+    background: rgba(234, 232, 228, 0.2);
+    margin: 0 auto 1.5rem;
+  }
+  .footer-copyright {
+    font-size: 0.8rem;
+    color: rgba(234, 232, 228, 0.5);
+    letter-spacing: 0.05em;
+  }
+
+  /* ===== Reveal animation ===== */
+  .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ===== Responsive ===== */
+  @media (max-width: 900px) {
+    .nav-inner { padding: 1rem 1.5rem; }
+    .nav-links {
+      display: none;
+      position: fixed;
+      top: 65px; left: 0; right: 0;
+      flex-direction: column;
+      background: var(--cream);
+      padding: 2rem;
+      gap: 1.5rem;
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-links.open { display: flex; }
+    .pay-btn { display: none; }
+    .menu-toggle { display: block; }
+    .moon { width: 60px; height: 60px; top: 15%; right: 8%; }
+    section, .awakening { padding: 5rem 1.5rem; }
+    .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .offerings-grid { grid-template-columns: 1fr; }
+    .form-row { grid-template-columns: 1fr; }
+    .about-image-wrap { max-width: 400px; margin: 0 auto; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="site-nav">
+  <div class="nav-inner">
+    <a href="#home" class="brand">Soul Truths <span>Intuitive</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Me</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="https://www.facebook.com/p/Soul-Truths-61557312599710/" target="_blank" rel="noopener" class="fb-link" aria-label="Facebook">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.04C6.5 2.04 2 6.53 2 12.06c0 5 3.66 9.15 8.44 9.9v-7H7.9v-2.9h2.54V9.85c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.23.19 2.23.19v2.47h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.45 2.9h-2.33v7a10 10 0 0 0 8.44-9.9c0-5.53-4.5-10.02-10-10.02z"/></svg>
+      </a></li>
+    </ul>
+    <a href="https://checkout.square.site/merchant/ML2VZ7K8PCZ5J/checkout/JX4CYZHEJ7ZUXACVOVEVB7WG" target="_blank" rel="noopener" class="pay-btn">Pay Here</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="moon"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Soul Truths Intuitive</div>
+    <h1>Breathe. Align.<br><em>Awaken.</em></h1>
+    <p>A sacred space for intuitive guidance, mediumship, and energy healing. Step away from the noise — your soul is calling you home.</p>
+    <a href="#offerings" class="btn">Begin Your Journey</a>
+  </div>
+  <div class="scroll-cue"></div>
+</section>
+
+<!-- ===== AWAKENING / VERBIAGE ===== -->
+<section class="awakening" id="awakening">
+  <div class="awakening-text reveal">
+    <p>More and more souls are awakening to their truth.</p>
+    <p>While books, videos, and classes can guide us, the most powerful path forward is the one that leads inward.</p>
+    <p>All the answers we seek already live within us. Our soul holds the memory of every lifetime we've ever lived.</p>
+    <p>We are not separate. We are all expressions of Divine Source.</p>
+    <p>And now, it is time to remember who we truly are.</p>
+    <div class="ornament">
+      <span class="ornament-line"></span>
+      <span>✦</span>
+      <span class="ornament-line"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap reveal">
+        <img class="about-image" src="beth.jpg" alt="Beth Simon — Soul Truths Intuitive">
+      </div>
+      <div class="about-text reveal">
+        <div class="section-eyebrow">About Me</div>
+        <h2 class="section-title">Meet <em>Beth Simon</em></h2>
+        <p>With over a decade of intuitive experience, I offer a heart-centered approach to spiritual guidance and healing. My work draws from a blend of psychic insight, mediumship, oracle and tarot readings, and energy clearing to support those seeking clarity, peace, and transformation.</p>
+        <p>Whether you're looking to connect with loved ones, realign your energy, or gain deeper understanding of your soul's path, I'm here to walk beside you. This is a sacred space to remember who you truly are.</p>
+        <div class="signature">— Beth</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OFFERINGS ===== -->
+<section class="offerings" id="offerings">
+  <div class="container">
+    <div class="offerings-header reveal">
+      <div class="section-eyebrow">What I Offer</div>
+      <h2 class="section-title">Sacred <em>Sessions</em></h2>
+    </div>
+    <div class="offerings-grid">
+      <div class="offering reveal">
+        <div class="offering-icon">✦</div>
+        <h3>Psychic Readings</h3>
+        <p>Receive clear, intuitive insight into your present moment and the path unfolding before you.</p>
+      </div>
+      <div class="offering reveal">
+        <div class="offering-icon">☾</div>
+        <h3>Mediumship</h3>
+        <p>Connect with loved ones who have crossed over and receive the messages your soul is ready to hear.</p>
+      </div>
+      <div class="offering reveal">
+        <div class="offering-icon">⚘</div>
+        <h3>Oracle &amp; Tarot</h3>
+        <p>Allow the cards to mirror your inner wisdom and reveal what your higher self already knows.</p>
+      </div>
+      <div class="offering reveal">
+        <div class="offering-icon">✧</div>
+        <h3>Energy Clearing</h3>
+        <p>Release what no longer serves you and realign with the divine source that flows through you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== INVITATION ===== -->
+<section class="invitation">
+  <div class="invitation-content reveal">
+    <h2>The journey inward<br><em>begins here</em>.</h2>
+    <p>When you're ready to remember, I'll be here to walk beside you.</p>
+    <a href="#contact" class="btn">Book a Session</a>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="section-eyebrow">Get in Touch</div>
+        <h2 class="section-title">Reach <em>out</em>.</h2>
+        <p style="color: var(--ink-soft);">Have a question or ready to schedule? Send a message or reach out directly — I'd love to hear from you.</p>
+        <div class="contact-details">
+          <div class="contact-row">
+            <div class="contact-label">Email</div>
+            <a href="mailto:Beth@SoulTruthsIntuitive.com" class="contact-value">Beth@SoulTruthsIntuitive.com</a>
+          </div>
+          <div class="contact-row">
+            <div class="contact-label">Call or Text</div>
+            <a href="tel:9526497545" class="contact-value">952-649-7545</a>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <form onsubmit="event.preventDefault(); alert('Thank you for reaching out. Beth will be in touch soon.'); this.reset();">
+          <div class="form-row">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+          </div>
+          <input type="tel" placeholder="Phone (optional)">
+          <textarea placeholder="Share what brings you here..." required></textarea>
+          <button type="submit" class="btn btn-dark" style="align-self: flex-start;">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="site-footer">
+  <div class="footer-brand">Soul Truths Intuitive</div>
+  <div class="footer-tagline">Remember who you truly are.</div>
+  <ul class="footer-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="https://www.facebook.com/p/Soul-Truths-61557312599710/" target="_blank" rel="noopener">Facebook</a></li>
+  </ul>
+  <div class="footer-divider"></div>
+  <div class="footer-copyright">© 2026 Soul Truths Intuitive · Beth Simon · All rights reserved.</div>
+</footer>
+
+<script>
+  // Mobile menu
+  const toggle = document.getElementById('menuToggle');
+  const links = document.getElementById('navLinks');
+  toggle.addEventListener('click', () => links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => links.classList.remove('open')));
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+
+</body>
+</html>
